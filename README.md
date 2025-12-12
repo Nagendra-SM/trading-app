@@ -40,12 +40,6 @@ A modern, responsive trading dashboard built with React, TypeScript, and Vite, f
    npm install
    ```
 
-3. Create a `.env` file in the root directory and add your Supabase credentials:
-   ```env
-   VITE_SUPABASE_URL=your_supabase_url
-   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
-   ```
-
 ## 🚦 Running the App
 
 - Start the development server:
